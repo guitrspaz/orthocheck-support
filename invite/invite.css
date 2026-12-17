@@ -1,0 +1,10 @@
+[hidden]{display:none}
+.wrap{max-width:46rem}
+.panel{padding:clamp(1.3rem,5vw,3rem);box-shadow:0 12px 32px #10283c09}
+details{border-top:1px solid var(--edge);padding:0;margin:1.6rem 0 -1rem}
+details[open]{margin-bottom:0}
+.contact{justify-content:center;min-height:48px}
+button{font:inherit;color:var(--teal);border:1px solid;border-radius:.7rem;background:white;cursor:pointer;padding:.65rem 1rem;font-weight:650}
+button:focus-visible{outline:3px solid #cc7700;outline-offset:.25rem}
+#status{font-size:.94rem;margin:.7rem 0}
+@media(max-width:33rem){.contact,button{width:100%}}

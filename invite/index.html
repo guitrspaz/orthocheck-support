@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'">
+<title>Shot list invitation | Orthocheck Field</title>
+<link rel="icon" href="../field.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="invite.css">
+<script src="invite.js" defer></script>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <span class="brand"><img src="../field.png" width="40" height="40" alt="">Orthocheck Field</span>
+    <a href="../">Support</a>
+  </nav>
+</header>
+<main class="wrap">
+  <article class="panel">
+    <p class="eyebrow">iCloud invitation</p>
+    <h1>Shared shot list</h1>
+    <div id="invite" hidden>
+      <p class="intro">Open the invitation on a device signed in to the Apple Account that received it.</p>
+      <a id="open" class="contact" rel="noreferrer">Open in Orthocheck
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
+      <p class="hint">If your browser asks, choose <strong>Open</strong>. You can review the list before saving a copy.</p>
+      <details id="help">
+        <summary>Did the app stay closed?</summary>
+        <p>Copy the invitation, then open Orthocheck Field and choose <strong>Jobs → Open iCloud invitation</strong>. Paste the link and choose <strong>Check invitation</strong>.</p>
+        <button type="button" id="copy">Copy invitation link</button>
+        <p role="status" id="status"></p>
+        <p class="hint">If you don’t have the app, ask the sender for a plain text list.</p>
+      </details>
+    </div>
+    <div id="missing">
+      <p class="intro">Open the original invitation from the person who shared the list. This page needs the complete link.</p>
+      <noscript><p>Enable JavaScript to use the open button, or open the invitation from Apple Mail or Messages.</p></noscript>
+    </div>
+  </article>
+</main>
+<footer><div class="wrap"><span>Orthocheck Field</span><a href="../privacy/">Privacy policy</a></div></footer>
+</body>
+</html>
