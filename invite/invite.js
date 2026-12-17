@@ -5,20 +5,22 @@
   const open = document.getElementById("open");
   const help = document.getElementById("help");
   const status = document.getElementById("status");
+  let appleLink = "";
   function showInvitation() {
     const match = /^#share=([A-Za-z0-9_-]{1,512})$/.exec(location.hash);
     const valid = Boolean(match && !location.search);
     status.textContent = "";
     help.open = false;
     open.removeAttribute("href");
-    if (valid) open.href = "https://www.icloud.com/share/" + match[1];
+    appleLink = valid ? "https://www.icloud.com/share/" + match[1] : "";
+    if (valid) open.href = "orthocheck://invite/" + match[1];
     document.getElementById("missing").hidden = valid;
     document.getElementById("invite").hidden = !valid;
   }
   showInvitation();
   window.addEventListener("hashchange", showInvitation);
 
-  // Use a real, user-initiated cross-domain link. Never auto-navigate on load.
+  // Ask to open the app only after a click. Never auto-navigate on load.
   // If Safari returns to this page, show the alternative without a redirect loop.
   const retryKey = "orthocheck-open-attempt";
   try {
@@ -31,13 +33,22 @@
     help.open = true;
   });
   document.getElementById("copy").addEventListener("click", async () => {
-    const url = open.getAttribute("href");
+    const url = appleLink;
     if (!url) return;
     try {
       await navigator.clipboard.writeText(url);
+      if (url !== appleLink) return;
       status.textContent = "Link copied. Open Orthocheck Field to check it.";
     } catch {
-      status.textContent = "Press and hold or right-click the Open in Orthocheck button, then choose Copy Link.";
+      if (url !== appleLink) return;
+      status.textContent = "Copy this link and paste it into Orthocheck Field.";
+      const link = document.createElement("input");
+      link.readOnly = true;
+      link.setAttribute("aria-label", "iCloud invitation link");
+      link.value = url;
+      status.appendChild(link);
+      link.focus();
+      link.select();
     }
   });
 })();
