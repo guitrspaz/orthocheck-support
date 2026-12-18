@@ -1,0 +1,59 @@
+ORTHOCHECK FIELD   /   PROPERTY PHOTOGRAPHY
+Three shot lists for field review
+
+Choose a list and adapt it to the client’s brief. Use the boxes below on paper or save an .ocshots file to Files and open it in Orthocheck Field with Jobs → Import shot list.
+
+Compare the requested views to your actual photos. Mark anything you need to revisit. Check your originals for focus and framing before you leave.
+
+----------------------------------------------------------
+
+EXTERIOR LISTING
+
+Show the driveway entrance clearly. Include the street and neighboring context in the wide view.
+Confirm any special requests with the client before the shoot.
+
+[ ] Front left
+[ ] Front right
+[ ] Rear left
+[ ] Rear right
+[ ] Driveway entrance
+[ ] Straight down
+[ ] Wide view of house and street
+
+Extra client request __________________________________
+Retakes _______________________________________________
+
+----------------------------------------------------------
+
+REPEAT SITE VISIT
+
+Compare framing with the previous visit. Keep the same landmarks near the edges.
+Check each view against the current brief and add any new client requests.
+
+[ ] Entrance from the street
+[ ] Wide view of property and road
+[ ] Front left
+[ ] Rear right
+[ ] Parking area
+[ ] Straight down - full site
+
+Extra client request __________________________________
+Retakes _______________________________________________
+
+----------------------------------------------------------
+
+WATERFRONT PROPERTY
+
+Keep the end of the dock in frame. Include both the house and shoreline in the wide view.
+Before leaving, check the originals for focus and framing.
+
+[ ] Front left
+[ ] Front right
+[ ] Driveway entrance
+[ ] Deck and backyard
+[ ] Dock and shoreline
+[ ] Wide view of house and inlet
+[ ] Straight down - full lot and dock
+
+Extra client request __________________________________
+Retakes _______________________________________________

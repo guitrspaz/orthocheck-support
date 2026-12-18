@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orthocheck Field | Drone photography shot lists for iPhone and iPad</title>
+<meta name="description" content="Check real estate drone photos against a shot list before you leave. Try a waterfront review, see a sample PDF and download three free field checklists.">
+<meta name="theme-color" content="#09283a">
+<link rel="canonical" href="https://guitrspaz.github.io/orthocheck-support/field/">
+<meta property="og:title" content="Did you get every shot? | Orthocheck Field">
+<meta property="og:description" content="Check a drone shoot on location and download free shot lists for your next property.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://guitrspaz.github.io/orthocheck-support/field/">
+<meta property="og:image" content="https://guitrspaz.github.io/orthocheck-support/field/waterfront.webp">
+<meta property="og:image:alt" content="Aerial view of a waterfront home and a long wooden dock.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="field.css">
+<script src="field.js" defer></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="tick" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+  <symbol id="sheet" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h4"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#main"><img src="icon.png" width="42" height="42" alt="">Orthocheck Field</a>
+    <div class="menu">
+      <a href="#demo">How it works</a>
+      <a href="#lists">Shot lists</a>
+      <a href="#plans">Pricing</a>
+    </div>
+    <a class="support" href="../index.html">Support <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="headline">
+    <div class="scene">
+      <img src="waterfront.webp" width="1672" height="941" alt="A waterfront house with the entire dock and boat visible from above." fetchpriority="high">
+      <div class="marker" aria-hidden="true">
+        <svg viewBox="0 0 100 66"><path d="M1 17V5Q1 1 5 1H17M83 1H95Q99 1 99 5V17M99 49V61Q99 65 95 65H83M17 65H5Q1 65 1 61V49"/></svg>
+        <span><svg><use href="#tick"/></svg> Full dock in frame</span>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="eyebrow">Shot lists for drone pilots</p>
+      <h1 id="headline">Did you get<br><em>every shot?</em></h1>
+      <p class="lead">Check photos against your client’s shot list on iPhone or iPad. Flag retakes before you leave.</p>
+      <div class="actions">
+        <a href="#demo" class="button">Try the demo <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="alt" href="#lists"><svg aria-hidden="true"><use href="#download"/></svg>Free shot lists</a>
+      </div>
+      <!-- Once the US listing is live, replace this line with the verified App Store link. -->
+      <p class="availability">Coming soon to the US App Store</p>
+    </div>
+  </section>
+
+  <section id="demo" class="wrap split section" aria-labelledby="demo-title">
+    <div class="copy">
+      <p class="eyebrow">Sample review</p>
+      <h2 id="demo-title">Is the whole dock in the shot?</h2>
+      <p>The client wants the full dock and shoreline. You’ve already confirmed the deck. Check the two photos and pick the one that covers the last request.</p>
+      <figure>
+        <img id="current" width="1672" height="941" loading="lazy" src="deck.webp" alt="The deck and lawn are visible but the end of the dock is outside the frame.">
+        <div class="choices interactive" hidden role="group" aria-label="Choose a photo">
+          <button type="button" aria-pressed="true"><img src="deck.webp" alt="" loading="lazy">Photo 1<svg aria-hidden="true"><use href="#tick"/></svg></button>
+          <button type="button" aria-pressed="false"><img src="waterfront.webp" alt="">Photo 2<svg aria-hidden="true"><use href="#tick"/></svg></button>
+        </div>
+        <noscript><img src="waterfront.webp" alt="The second photo shows the full dock and shoreline."></noscript>
+        <figcaption>This demo uses a fictional property and a preset answer. In the app, you decide whether a view meets the brief.</figcaption>
+      </figure>
+      <div class="interactive" hidden>
+        <p class="count" id="count">1 of 2 views confirmed</p>
+        <progress id="progress" aria-label="Views confirmed" value="1" max="2"></progress>
+        <p id="feedback" role="status" aria-live="polite">Select a photo, then confirm your choice.</p>
+        <button id="confirm" class="button" type="button">Confirm view <svg aria-hidden="true"><use href="#tick"/></svg></button>
+        <button id="reset" type="button" class="textlink" hidden>Try again</button>
+      </div>
+      <a class="pdf" href="sample.pdf"><svg aria-hidden="true"><use href="#sheet"/></svg>View the sample delivery PDF</a>
+    </div>
+  </section>
+
+  <section class="steps" aria-label="How Orthocheck Field works">
+    <ol class="wrap">
+      <li><h3>Import on site</h3><p>Choose photos in Files or connect a compatible card reader. Review local previews offline and keep the originals on your card.</p></li>
+      <li><h3>Check before you leave</h3><p>Confirm each view yourself. Open “Ready to leave?” to find retakes, open views and missing previews. Check the originals for critical focus.</p></li>
+      <li><h3>Send the handoff</h3><p>Once every view is confirmed and its preview is available, share a PDF with reference images, filenames and an optional gallery link.</p></li>
+    </ol>
+  </section>
+
+  <section id="lists" class="wrap split section" aria-labelledby="list-title">
+    <div class="copy">
+      <p class="eyebrow">Free downloads</p>
+      <h2 id="list-title">Take a shot list to your next job.</h2>
+      <p>Pick a checklist and adapt it to the brief. Print the text version today, or save a list to Files and choose <strong>Jobs → Import shot list</strong> in Orthocheck Field.</p>
+      <a class="button" href="lists/Orthocheck-Field-checklists.zip" download><svg aria-hidden="true"><use href="#download"/></svg>Get all three lists <small>ZIP</small></a>
+      <a class="pdf" href="lists/Checklists.txt">Open printable text</a>
+    </div>
+    <div class="templates">
+      <details open>
+        <summary>Waterfront property <span>7 views</span></summary>
+        <ul><li>Front left</li><li>Front right</li><li>Driveway entrance</li><li>Deck and backyard</li><li>Dock and shoreline</li><li>Wide view of house and inlet</li><li>Straight down - full lot and dock</li></ul>
+        <a href="lists/Waterfront-property.ocshots" download>Download waterfront list (.ocshots)</a>
+      </details>
+      <details>
+        <summary>Exterior listing <span>7 views</span></summary>
+        <ul><li>Front left</li><li>Front right</li><li>Rear left</li><li>Rear right</li><li>Driveway entrance</li><li>Straight down</li><li>Wide view of house and street</li></ul>
+        <a href="lists/Exterior-listing.ocshots" download>Download exterior list (.ocshots)</a>
+      </details>
+      <details>
+        <summary>Repeat site visit <span>6 views</span></summary>
+        <ul><li>Entrance from the street</li><li>Wide view of property and road</li><li>Front left</li><li>Rear right</li><li>Parking area</li><li>Straight down - full site</li></ul>
+        <a href="lists/Repeat-site-visit.ocshots" download>Download repeat visit list (.ocshots)</a>
+      </details>
+    </div>
+  </section>
+
+  <section id="plans" class="plans section" aria-labelledby="plan-title">
+    <div class="wrap">
+      <p class="eyebrow">US pricing</p>
+      <h2 id="plan-title">Finish a job for free.</h2>
+      <div class="plan-grid">
+        <div><h3>Orthocheck Field</h3>
+        <p class="price">Free</p>
+        <ul><li>Save jobs and reuse your own shot lists.</li><li>Review photos offline, confirm views and mark retakes.</li><li>Share files or text and receive iCloud invitations.</li><li>Export standard delivery PDFs.</li></ul></div>
+        <div><h3>Orthocheck Pro</h3>
+        <p class="price">$4.99 <span>/ month</span> <span>or</span> $39.99 <span>/ year</span></p>
+        <ul><li>Get everything in Free, plus on-device photo suggestions for each new batch. You decide which shots count.</li><li>Invite contractors to a read-only shot list with notes. Recipients can import it for free. Both sides need iCloud and an internet connection for invitations.</li></ul></div>
+      </div>
+      <p class="fine">Planned US launch prices. Annual billing saves $19.89 compared with 12 monthly payments. Both Pro plans renew automatically until canceled. Saved work stays available if Pro ends. <a href="../index.html#pro">Subscription help</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a></p>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><a class="brand" href="#main"><img src="icon.png" width="34" height="34" alt="">Orthocheck Field</a><span>iOS and iPadOS 17 or later</span><a href="../index.html">Support</a><a href="../privacy/index.html">Privacy</a></footer>
+</body>
+</html>
