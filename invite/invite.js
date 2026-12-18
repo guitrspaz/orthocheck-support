@@ -5,16 +5,22 @@
   const open = document.getElementById("open");
   const help = document.getElementById("help");
   const status = document.getElementById("status");
-  let appleLink = "";
+  const singleStatus = document.getElementById("singleStatus");
+  let copyLink = "";
   function showInvitation() {
     const match = /^#share=([A-Za-z0-9_-]{1,512})$/.exec(location.hash);
     const valid = Boolean(match && !location.search);
+    const single = !location.search && /^#share=once\.[A-Za-z0-9_-]{1,2731}$/.test(location.hash);
     status.textContent = "";
+    singleStatus.textContent = "";
     help.open = false;
     open.removeAttribute("href");
-    appleLink = valid ? "https://www.icloud.com/share/" + match[1] : "";
+    copyLink = valid ? "https://www.icloud.com/share/" + match[1] : "";
+    // Keep the complete one-time link on HTTPS. Never put it into the custom scheme.
+    if (single) copyLink = "https://guitrspaz.github.io/orthocheck-support/invite/" + location.hash;
     if (valid) open.href = "orthocheck://invite/" + match[1];
-    document.getElementById("missing").hidden = valid;
+    document.getElementById("single").hidden = !single;
+    document.getElementById("missing").hidden = valid || single;
     document.getElementById("invite").hidden = !valid;
   }
   showInvitation();
@@ -32,23 +38,25 @@
     try { sessionStorage.setItem(retryKey, String(Date.now())); } catch {}
     help.open = true;
   });
-  document.getElementById("copy").addEventListener("click", async () => {
-    const url = appleLink;
+  async function copyInvitation(target) {
+    const url = copyLink;
     if (!url) return;
     try {
       await navigator.clipboard.writeText(url);
-      if (url !== appleLink) return;
-      status.textContent = "Link copied. Open Orthocheck Field to check it.";
+      if (url !== copyLink) return;
+      target.textContent = "Link copied. Open Orthocheck Field to check it.";
     } catch {
-      if (url !== appleLink) return;
-      status.textContent = "Copy this link and paste it into Orthocheck Field.";
+      if (url !== copyLink) return;
+      target.textContent = "Copy this link and paste it into Orthocheck Field.";
       const link = document.createElement("input");
       link.readOnly = true;
       link.setAttribute("aria-label", "iCloud invitation link");
       link.value = url;
-      status.appendChild(link);
+      target.appendChild(link);
       link.focus();
       link.select();
     }
-  });
+  }
+  document.getElementById("copy").addEventListener("click", () => copyInvitation(status));
+  document.getElementById("copySingle").addEventListener("click", () => copyInvitation(singleStatus));
 })();
