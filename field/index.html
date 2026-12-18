@@ -14,8 +14,8 @@
 <meta property="og:image" content="https://guitrspaz.github.io/orthocheck-support/field/waterfront.webp">
 <meta property="og:image:alt" content="Aerial view of a waterfront home and a long wooden dock.">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="field.css">
-<script src="field.js" defer></script>
+<link rel="stylesheet" href="field.css?v=2">
+<script src="field.js?v=2" defer></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -66,8 +66,8 @@
       <figure>
         <img id="current" width="1672" height="941" loading="lazy" src="deck.webp" alt="The deck and lawn are visible but the end of the dock is outside the frame.">
         <div class="choices interactive" hidden role="group" aria-label="Choose a photo">
-          <button type="button" aria-pressed="true"><img src="deck.webp" alt="" loading="lazy">Photo 1<svg aria-hidden="true"><use href="#tick"/></svg></button>
-          <button type="button" aria-pressed="false"><img src="waterfront.webp" alt="">Photo 2<svg aria-hidden="true"><use href="#tick"/></svg></button>
+          <button type="button" aria-pressed="true"><img src="deck.webp" alt="" loading="lazy">Photo 1</button>
+          <button type="button" aria-pressed="false"><img src="waterfront.webp" alt="">Photo 2</button>
         </div>
         <noscript><img src="waterfront.webp" alt="The second photo shows the full dock and shoreline."></noscript>
         <figcaption>This demo uses a fictional property and a preset answer. In the app, you decide whether a view meets the brief.</figcaption>
@@ -75,9 +75,14 @@
       <div class="interactive" hidden>
         <p class="count" id="count">1 of 2 views confirmed</p>
         <progress id="progress" aria-label="Views confirmed" value="1" max="2"></progress>
-        <p id="feedback" role="status" aria-live="polite">Select a photo, then confirm your choice.</p>
+        <p id="feedback" role="status" aria-live="polite" aria-atomic="true">
+          <strong id="verdict"></strong>
+          <span id="reason"></span>
+        </p>
         <button id="confirm" class="button" type="button">Confirm view <svg aria-hidden="true"><use href="#tick"/></svg></button>
-        <button id="reset" type="button" class="textlink" hidden>Try again</button>
+        <button id="reset" class="button" type="button" hidden>Replay demo
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4v6h6M3.5 10a9 9 0 1 1 1.8 8"/></svg>
+        </button>
       </div>
       <a class="pdf" href="sample.pdf"><svg aria-hidden="true"><use href="#sheet"/></svg>View the sample delivery PDF</a>
     </div>
