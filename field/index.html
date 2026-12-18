@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://guitrspaz.github.io/orthocheck-support/field/waterfront.webp">
 <meta property="og:image:alt" content="Aerial view of a waterfront home and a long wooden dock.">
 <link rel="icon" href="icon.png">
-<link rel="stylesheet" href="field.css?v=2">
+<link rel="stylesheet" href="field.css?v=3">
 <script src="field.js?v=2" defer></script>
 </head>
 <body>
@@ -30,7 +30,7 @@
     <a class="brand" href="#main"><img src="icon.png" width="42" height="42" alt="">Orthocheck Field</a>
     <div class="menu">
       <a href="#demo">How it works</a>
-      <a href="#lists">Shot lists</a>
+      <a href="#lists">Free shot lists</a>
       <a href="#plans">Pricing</a>
     </div>
     <a class="support" href="../index.html">Support <svg aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -50,8 +50,8 @@
       <h1 id="headline">Did you get<br><em>every shot?</em></h1>
       <p class="lead">Check photos against your client’s shot list on iPhone or iPad. Flag retakes before you leave.</p>
       <div class="actions">
-        <a href="#demo" class="button">Try the demo <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-        <a class="alt" href="#lists"><svg aria-hidden="true"><use href="#download"/></svg>Free shot lists</a>
+        <a href="#demo" class="button">Try it yourself <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="alt" href="#video"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg>Watch demo · 29s</a>
       </div>
       <!-- Once the US listing is live, replace this line with the verified App Store link. -->
       <p class="availability">Coming soon to the US App Store</p>
@@ -88,12 +88,35 @@
     </div>
   </section>
 
-  <section class="steps" aria-label="How Orthocheck Field works">
-    <ol class="wrap">
-      <li><h3>Import on site</h3><p>Choose photos in Files or connect a compatible card reader. Review local previews offline and keep the originals on your card.</p></li>
-      <li><h3>Check before you leave</h3><p>Confirm each view yourself. Open “Ready to leave?” to find retakes, open views and missing previews. Check the originals for critical focus.</p></li>
-      <li><h3>Send the handoff</h3><p>Once every view is confirmed and its preview is available, share a PDF with reference images, filenames and an optional gallery link.</p></li>
-    </ol>
+  <section id="video" class="steps" aria-labelledby="video-title">
+    <div class="wrap walkthrough">
+      <div>
+        <p class="eyebrow">iPhone demo · 29 seconds</p>
+        <h2 id="video-title">One last check before you pack up.</h2>
+      </div>
+      <div class="player">
+        <video controls playsinline preload="none" width="1080" height="1920" poster="waterfront-demo.jpg"
+               aria-label="Review a waterfront shoot in Orthocheck Field" aria-describedby="video-note">
+          <source src="waterfront-demo.mp4" type='video/mp4; codecs="avc1.640028"'>
+          <source src="waterfront-demo.webm" type='video/webm; codecs="vp9"'>
+          <a href="waterfront-demo.mp4">Open the waterfront demo (MP4)</a>
+        </video>
+        <p id="video-note">Silent with on-screen captions</p>
+        <a href="waterfront-demo.mp4">Open MP4 · 2.4 MB</a>
+      </div>
+      <div class="guide">
+        <ol>
+          <li><h3>Import on site</h3><p>Choose photos in Files or connect a compatible card reader. Review local previews offline and keep the originals on your card.</p></li>
+          <li><h3>Check before you leave</h3><p>Open “Ready to leave?” to find open views, retakes and missing previews. You decide which shots count. Check the originals for focus.</p></li>
+          <li><h3>Share a delivery PDF</h3><p>Once every view has a confirmed photo and an available preview, share a PDF with reference images, filenames and an optional gallery link.</p></li>
+        </ol>
+        <details>
+          <summary>Read the video description</summary>
+          <p>In this sample job, “Ready to leave?” shows one open request for the full dock and shoreline. The photographer compares two photos. The deck shot cuts off the far end of the dock. The wider shot shows the entire dock and shoreline.</p>
+          <p>The photographer confirms the wide shot and checks again. Both views are confirmed with no retakes. The delivery PDF pairs “Deck and backyard” with Deck.png and “Full dock and shoreline” with Waterfront.png.</p>
+        </details>
+      </div>
+    </div>
   </section>
 
   <section id="lists" class="wrap split section" aria-labelledby="list-title">
